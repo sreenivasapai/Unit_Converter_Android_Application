@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">UnitConverter</string>
+    <string-array name="conversionTypes">
+        <item>Km to Miles</item>
+        <item>Miles to Km</item>
+        <item>Kg to Pounds</item>
+        <item>Pounds to Kg</item>
+        <item>Celsius to Fahrenheit</item>
+        <item>Fahrenheit to Celsius</item>
+    </string-array>
+
+</resources>
